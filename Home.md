@@ -49,3 +49,15 @@
 - [[EP3 Demo Scenario]]
 - [[EP4 Demo Scenario]]
 - [[EP5 Demo Scenario]]
+
+## 데모 촬영 스크립트
+
+EP별 영상 촬영용 스크립트 (`[화면]`, `[나레이션]`, `[액션]` 형식):
+
+| EP | 스크립트 | 예상 길이 |
+|----|---------|----------|
+| EP1 | [`EP1_demo_script.md`](../blob/main/docs/demo/EP1_demo_script.md) | 5~7분 |
+| EP2 | [`EP2_demo_script.md`](../blob/main/docs/demo/EP2_demo_script.md) | 8~10분 |
+| EP3 | [`EP3_demo_script.md`](../blob/main/docs/demo/EP3_demo_script.md) | 8~10분 |
+| EP4 | [`EP4_demo_script.md`](../blob/main/docs/demo/EP4_demo_script.md) | 5~7분 |
+| EP5 | [`EP5_demo_script.md`](../blob/main/docs/demo/EP5_demo_script.md) | 7~9분 |
